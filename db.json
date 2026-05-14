@@ -1,0 +1,19 @@
+{
+    "user":[
+        {
+         "name" :"shifa yasmin",  
+         "course":"computer science",
+         "id":1
+        },
+         {
+         "name" :"safa yasmin",  
+         "course":"computer science",
+         "id":2
+        },
+         {
+         "name" :"shahma fathima",  
+         "course":"biology science",
+         "id":3
+        }
+    ]
+}
